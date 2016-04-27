@@ -1,4 +1,7 @@
 #usage
+
+Assuming that your Git repo is in C:/foo then you can use the following commands.
+
 ###### Create a new release from scratch:
        GitVersionReleaseManager "c:/foo/bar project" --create
 ###### Update a release:
