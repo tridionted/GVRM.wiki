@@ -1,4 +1,4 @@
-# How Git Version Release Manager
+# How to create a Release from a folder in Git
 We have a large number of Extensions stored in one folder, and committed to Git, but we need to track the version information of each Extension that is release, as these folders contain just a couple of files, it seems overkill to create a repo for each one, and we`re not big enough to warrant a full CD solution so this is our solution.
 
 All of the Extensions are stored in one Git repository in the following hierarchy
