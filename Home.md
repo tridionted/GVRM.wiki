@@ -14,7 +14,7 @@ Inside each Extension folder there is a version.txt file that is in the followin
 Once you have completed your change for an extension and you are ready to deploy your changes
 
 * Make sure all the changes are pushed back in to Git and that your local repo is fully up-to-date
-* Run “Git Version Release Manager” which will automatically run through the following [Useage and arguments]
+* Run “Git Version Release Manager” which will automatically run through the following [Useage and arguments](Useage and arguments)
  * Check there are no Untracked, UnStaged or Uncommited changes
  * Check that your repo is the latest version
  * Update the version.txt file with the following info
