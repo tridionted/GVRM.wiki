@@ -5,7 +5,7 @@ Assuming that your Git repo is in C:/foo then you can use the following commands
 ###### Create a new release from scratch:
        GitVersionReleaseManager "c:/foo/bar project" --create
 ###### Update a release:
-       GitVersionReleaseManager "c:/foo/bar project" --create
+       GitVersionReleaseManager "c:/foo/bar project"
 ###### Update version of release:
        GitVersionReleaseManager "c:/foo/bar project"
 ###### Update version of release, but exclude sample.txt:
