@@ -6,8 +6,6 @@ Assuming that your Git repo is in C:/foo then you can use the following commands
        GitVersionReleaseManager "c:/foo/bar project" --create
 ###### Update a release:
        GitVersionReleaseManager "c:/foo/bar project"
-###### Update version of release:
-       GitVersionReleaseManager "c:/foo/bar project"
 ###### Update version of release, but exclude sample.txt:
        GitVersionReleaseManager "c:/foo/bar project" --exclude sample.txt
 ###### Update version of release, and put version file in root and in /foo in zip
